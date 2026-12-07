@@ -25,7 +25,6 @@
           <span>LetGod</span>
         </a>
         <div class="menu">
-          <a href="features/">Features</a>
           <a href="faq/">FAQ</a>
           <a href="safety/">Safety</a>
           <a href="contact/">Contact</a>
@@ -40,7 +39,7 @@
       <div class="container hero__grid">
         <div class="hero__text">
           <h1>Let go, and let God</h1>
-          <p class="lead">Whatever is on your heart, bring it to God. Find Scripture, prayer and moments of reflection for the season you’re in.</p>
+          <p class="lead">A daily Christian companion that helps you bring your emotions, prayers and everyday experiences into your relationship with God.</p>
           <div class="actions">
             <a class="btn btn--accent" href="https://play.google.com/store/apps/details?id=com.goldbrim.letgodapp">Get it on Android</a>
           </div>
@@ -63,7 +62,7 @@
         <h2 id="checkin-title">What are you bringing to God?</h2>
         <p class="lead">Whether it is worry, exhaustion, doubt, or something else, there’s room for it here.</p>
       </div>
-      <div class="container">
+      <div class="container checkin__body">
         <ol class="steps">
           <li data-reveal style="--i:0">
             <h3><span class="step__num" aria-hidden="true">1</span>Name what’s on your heart</h3>
@@ -82,6 +81,9 @@
             <p>Look back on the seasons you’ve walked through with God.</p>
           </li>
         </ol>
+        <figure class="screen screen--journey" data-slot="screen-journey" data-kind="product" data-alt="The Journey tab in the app">
+          <img src="assets/img/screen-journey.webp" width="401" height="835" alt="My Journey: past check-ins along one path, filtered by Anxiety, Uncertainty and Weakness, each with its verse, such as Colossians 3:15 and Psalm 4:8" loading="lazy">
+        </figure>
       </div>
     </section>
 
@@ -141,41 +143,47 @@
           <h2 id="plans-title">Grow in prayer, day by day</h2>
           <p class="lead">Build meaningful habits of prayer and reflection for free, with more opportunities to personalize your spiritual journey through Personal insights.</p>
         </div>
+        <div class="insights">
         <figure class="rhythm">
           <div class="rhythm__card">
-            <p class="rhythm__title" id="rhythm-title">Weekly rhythm</p>
+            <div class="rhythm__head">
+              <p class="rhythm__title" id="rhythm-title">Weekly rhythm</p>
+              <p class="rhythm__peak">Strongest on Sunday</p>
+            </div>
             <ol class="rhythm__bars" aria-labelledby="rhythm-title">
-              <li style="--v:2"><span class="rhythm__count" aria-hidden="true">2</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">M</span><span class="visually-hidden">Monday, 2 check-ins</span></li>
-              <li style="--v:1"><span class="rhythm__count" aria-hidden="true">1</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">T</span><span class="visually-hidden">Tuesday, 1 check-in</span></li>
-              <li style="--v:3"><span class="rhythm__count" aria-hidden="true">3</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">W</span><span class="visually-hidden">Wednesday, 3 check-ins</span></li>
-              <li style="--v:2"><span class="rhythm__count" aria-hidden="true">2</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">T</span><span class="visually-hidden">Thursday, 2 check-ins</span></li>
-              <li style="--v:3"><span class="rhythm__count" aria-hidden="true">3</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">F</span><span class="visually-hidden">Friday, 3 check-ins</span></li>
-              <li style="--v:1"><span class="rhythm__count" aria-hidden="true">1</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">S</span><span class="visually-hidden">Saturday, 1 check-in</span></li>
-              <li style="--v:4"><span class="rhythm__count" aria-hidden="true">4</span><span class="rhythm__bar"></span><span class="rhythm__day" aria-hidden="true">S</span><span class="visually-hidden">Sunday, 4 check-ins</span></li>
+              <li style="--v:2"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">2</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">M</span><span class="visually-hidden">Monday, 2 check-ins</span></li>
+              <li style="--v:1"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">1</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">T</span><span class="visually-hidden">Tuesday, 1 check-in</span></li>
+              <li style="--v:3"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">3</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">W</span><span class="visually-hidden">Wednesday, 3 check-ins</span></li>
+              <li style="--v:2"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">2</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">T</span><span class="visually-hidden">Thursday, 2 check-ins</span></li>
+              <li style="--v:3"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">3</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">F</span><span class="visually-hidden">Friday, 3 check-ins</span></li>
+              <li style="--v:1"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">1</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">S</span><span class="visually-hidden">Saturday, 1 check-in</span></li>
+              <li class="is-peak" style="--v:4"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">4</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">S</span><span class="visually-hidden">Sunday, 4 check-ins</span></li>
             </ol>
             <p class="rhythm__foot">Each bar reflects check-ins saved on that weekday.</p>
           </div>
         </figure>
+        <figure class="terms">
+          <div class="terms__card">
+            <div class="rhythm__head">
+              <p class="rhythm__title" id="terms-title">Terms</p>
+              <p class="rhythm__peak">Anxiety most often</p>
+            </div>
+            <ol class="terms__list" aria-labelledby="terms-title">
+              <li class="is-peak" style="--share:0.55"><span class="terms__label">Anxiety</span><span class="terms__value">11 <span class="terms__pct">55%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+              <li style="--share:0.15"><span class="terms__label">Uncertainty</span><span class="terms__value">3 <span class="terms__pct">15%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+              <li style="--share:0.10"><span class="terms__label">Weakness</span><span class="terms__value">2 <span class="terms__pct">10%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+              <li style="--share:0.10"><span class="terms__label">Grief</span><span class="terms__value">2 <span class="terms__pct">10%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+              <li style="--share:0.10"><span class="terms__label">Gratitude</span><span class="terms__value">2 <span class="terms__pct">10%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+            </ol>
+          </div>
+        </figure>
+        </div>
       </div>
     </section>
 
-    <section class="care" aria-labelledby="care-title">
-      <div class="container grid12">
-        <h2 id="care-title" class="care__title">Built with faith and care</h2>
-        <dl class="care__list">
-          <div>
-            <dt>Rooted in Christ</dt>
-            <dd>Grounded in Scripture and Christian faith, and welcoming to anyone seeking a place to pray and reflect.</dd>
-          </div>
-          <div>
-            <dt>Your privacy matters</dt>
-            <dd>Stay in control of your account and personal data, with the freedom to delete them whenever you choose.</dd>
-          </div>
-          <div>
-            <dt>Spiritual support</dt>
-            <dd>LetGod is designed for prayer, spiritual reflection and personal growth. It is not a substitute for professional mental health care or emergency support.</dd>
-          </div>
-        </dl>
+    <section class="care" aria-label="Spiritual support">
+      <div class="container">
+        <p class="care__statement">LetGod is designed for prayer, spiritual reflection and personal growth. It is not a substitute for professional mental health care or emergency support.</p>
       </div>
     </section>
 
@@ -197,9 +205,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="footer__statement">Every season. Every emotion.<br>Make room for God in your everyday life.</p>
       <nav class="footer__links" aria-label="Footer">
-        <a href="features/">Features</a>
         <a href="faq/">FAQ</a>
         <a href="safety/">Safety standards</a>
         <a href="contact/">Contact</a>
