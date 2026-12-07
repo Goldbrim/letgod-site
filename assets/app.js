@@ -1,4 +1,6 @@
 ﻿(function () {
+  document.documentElement.classList.add("js");
+
   const normalizePath = (path) => {
     if (!path) return "/";
     let p = path.replace(/\/index\.html$/, "/");
@@ -16,19 +18,23 @@
     }
   });
 
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          io.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12 }
-  );
-
-  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+  const revealed = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -10% 0px" }
+    );
+    revealed.forEach((el) => io.observe(el));
+  } else {
+    revealed.forEach((el) => el.classList.add("is-in"));
+  }
 
   const yearNode = document.getElementById("year");
   if (yearNode) yearNode.textContent = String(new Date().getFullYear());
