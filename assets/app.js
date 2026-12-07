@@ -36,6 +36,17 @@
     revealed.forEach((el) => el.classList.add("is-in"));
   }
 
+  // A breeze through the garden bed each time it comes into view; the CSS keeps it under five seconds.
+  const bed = document.querySelector(".flowers");
+  if (bed && "IntersectionObserver" in window) {
+    new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => bed.classList.toggle("is-swaying", entry.isIntersecting));
+      },
+      { threshold: 0.4 }
+    ).observe(bed);
+  }
+
   const yearNode = document.getElementById("year");
   if (yearNode) yearNode.textContent = String(new Date().getFullYear());
 })();

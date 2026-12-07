@@ -13,6 +13,7 @@
   --nav-h: 64px;
   --shadow-screen: 0 1px 2px color-mix(in oklab, var(--color-ink) 12%, transparent), 0 18px 40px color-mix(in oklab, var(--color-ink) 18%, transparent);
   --outline-img: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --color-soil: color-mix(in oklab, var(--color-sage) 28%, var(--color-sage-wash));
   --color-wash-gold: color-mix(in oklab, var(--color-accent) 16%, var(--color-paper));
 }
 
@@ -253,7 +254,7 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .practices li:first-child > div { grid-row: 2; }
 .practices li:first-child h3 { font-size: var(--text-2xl); }
 
-/* ---------- Prayer Garden: six flowers ---------- */
+/* ---------- Prayer Garden: the six flowers planted as one bed ---------- */
 
 .garden { padding-block: var(--section-gap-s); background: var(--color-sage-wash); }
 .split-head {
@@ -265,16 +266,41 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 }
 .split-head h2 { grid-column: 1 / 7; }
 .split-head .lead { grid-column: 8 / 13; }
+/* Each flower stands in its own column at its own height, all rooted on one ground line; names and meanings sit at their feet. */
 .flowers {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: var(--space-xl) var(--gap-columns);
+  grid-template-rows: auto auto;
+  row-gap: var(--space-xl);
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.flowers li { display: grid; gap: var(--space-2xs); }
-.flowers img { width: 100%; height: 220px; object-fit: contain; object-position: 50% 100%; margin-bottom: var(--space-md); }
+.flowers::before {
+  content: "";
+  grid-row: 1;
+  grid-column: 1 / -1;
+  align-self: end;
+  height: 1.5rem;
+  margin-bottom: calc(-1 * var(--space-sm));
+  border-radius: 50%;
+  background: var(--color-soil);
+  mask-image: linear-gradient(90deg, transparent, var(--color-ink) 10%, var(--color-ink) 90%, transparent);
+}
+.flowers li { display: contents; }
+.flowers img { position: relative; z-index: 1; grid-row: 1; grid-column: var(--c); justify-self: center; align-self: end; width: auto; max-width: none; height: var(--h); }
+/* A breeze passes left to right: each flower bends from its root twice, then stands still (under five seconds in all).
+   A skew anchored at the base keeps the soil in each picture still while the blooms lean. */
+.flowers img { transform-origin: 50% 100%; --sway: 2.4deg; }
+.flowers li:nth-child(even) img { --sway: -2deg; }
+.flowers.is-swaying img { animation: sway 2.1s var(--ease-in-out) calc(var(--c) * 110ms) 2 both; }
+@keyframes sway {
+  0%, 100% { transform: skewX(0deg); }
+  30% { transform: skewX(var(--sway)); }
+  70% { transform: skewX(calc(var(--sway) * -0.6)); }
+}
+@media (prefers-reduced-motion: reduce) { .flowers.is-swaying img { animation: none; } }
+.flowers__label { grid-row: 2; grid-column: var(--c); display: grid; gap: var(--space-2xs); justify-items: center; text-align: center; }
 .flowers h3 { font-size: var(--text-xl); }
 .flowers p { color: var(--color-ink-2); }
 
@@ -452,7 +478,11 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
   .practices li:first-child img { height: 10rem; }
   .split-head { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
   .split-head h2, .split-head .lead { grid-column: 1 / -1; }
-  .flowers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .flowers { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: none; gap: var(--space-xl) var(--space-md); }
+  .flowers::before { content: none; }
+  .flowers li { display: grid; justify-items: center; align-content: end; gap: var(--space-md); }
+  .flowers img, .flowers__label { grid-row: auto; grid-column: auto; }
+  .flowers img { height: calc(var(--h) * 0.7); }
   .close { min-height: 0; }
   .close__art { position: relative; aspect-ratio: 16 / 9; }
   .close__art > img { object-position: 100% 50%; }
@@ -463,7 +493,7 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
 @media (max-width: 40rem) {
   .flowers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .flowers img { height: 160px; }
+  .flowers img { height: calc(var(--h) * 0.6); }
   .rhythm__card { padding: var(--space-lg); }
   .rhythm__bars { gap: var(--space-xs); }
   .rhythm__track { height: 11rem; }
