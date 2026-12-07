@@ -13,6 +13,7 @@
   --nav-h: 64px;
   --shadow-screen: 0 1px 2px color-mix(in oklab, var(--color-ink) 12%, transparent), 0 18px 40px color-mix(in oklab, var(--color-ink) 18%, transparent);
   --outline-img: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --color-wash-gold: color-mix(in oklab, var(--color-accent) 16%, var(--color-paper));
 }
 
 /* ---------- Shared ---------- */
@@ -215,7 +216,7 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .steps p { max-width: 46ch; color: var(--color-ink-2); }
 .screen--journey { grid-column: 1 / 5; grid-row: 1; justify-self: center; width: min(100%, 21rem); aspect-ratio: 401 / 835; box-shadow: 0 0 0 6px var(--color-surface), var(--shadow-screen); }
 
-/* ---------- Devotions: five practices across ---------- */
+/* ---------- Devotions: Prayer Journal as the tall tile, the other four beside it ---------- */
 
 .devotions { padding-block: var(--section-gap-s) var(--section-gap-l); }
 .devotions__body { display: grid; gap: var(--space-2xl); }
@@ -223,16 +224,34 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .devotions__head .lead { max-width: none; }
 .practices {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: var(--gap-columns);
+  grid-template-columns: minmax(0, 1.15fr) repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.practices li { display: grid; align-content: start; gap: var(--space-md); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); }
-.practices img { width: 100%; height: 120px; object-fit: contain; object-position: 0 50%; }
-.practices h3 { margin-bottom: var(--space-2xs); }
+.practices li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-xl) var(--space-lg) var(--space-xl) var(--space-xl);
+  border-radius: var(--radius-card);
+  background: var(--color-paper-2);
+}
+.practices li > div { grid-column: 1; grid-row: 1; }
+.practices img { grid-column: 2; grid-row: 1; width: 7rem; height: 6rem; object-fit: contain; }
+.practices h3 { margin-bottom: var(--space-xs); }
 .practices p { color: var(--color-ink-2); }
+.practices li:first-child {
+  grid-row: span 2;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: space-between;
+  background: var(--color-wash-gold);
+}
+.practices li:first-child img { grid-column: 1; grid-row: 1; width: 100%; height: 13rem; }
+.practices li:first-child > div { grid-row: 2; }
+.practices li:first-child h3 { font-size: var(--text-2xl); }
 
 /* ---------- Prayer Garden: six flowers ---------- */
 
@@ -427,10 +446,10 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
   .rhythm, .terms { width: 100%; }
   .checkin__body { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-2xl); }
   .steps, .screen--journey { grid-column: 1 / -1; grid-row: auto; }
-  .practices { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .practices li { grid-template-columns: 112px minmax(0, 1fr); align-items: center; gap: var(--space-lg); padding-block: var(--space-md); }
-  .practices li:last-child { border-bottom: 1px solid var(--color-rule); }
-  .practices img { width: 112px; height: 84px; }
+  .practices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+  .practices li { padding: var(--space-lg); }
+  .practices li:first-child { grid-column: 1 / -1; grid-row: auto; }
+  .practices li:first-child img { height: 10rem; }
   .split-head { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
   .split-head h2, .split-head .lead { grid-column: 1 / -1; }
   .flowers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -449,5 +468,7 @@ a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
   .rhythm__bars { gap: var(--space-xs); }
   .rhythm__track { height: 11rem; }
   .steps li { padding-left: var(--space-2xl); }
+  .practices { grid-template-columns: minmax(0, 1fr); }
+  .practices img { width: 6rem; height: 5rem; }
   .terms__card { padding: var(--space-lg); }
 }
