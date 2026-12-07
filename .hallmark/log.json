@@ -1,0 +1,35 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "tab walk (Workbench variant)",
+  "theme": "brand",
+  "axes": "light/roman-serif/warm",
+  "hero": "Stage",
+  "nav": "floating pill",
+  "footer": "statement",
+  "imagery": "screenshots 2 (adb emulator), app art 13",
+  "photos": [],
+  "entry": "waitlist",
+  "fingerprint": "stage-hero/steps/split-screen-rows/flower-grid/table/field-band/art-close",
+  "sections": [
+   "hero",
+   "steps",
+   "split rows",
+   "grid",
+   "table",
+   "band",
+   "close"
+  ],
+  "signature": "the app river painting with the real Home screen standing in it",
+  "waived": [
+   "78",
+   "77",
+   "79",
+   "44a"
+  ],
+  "prompt": "marketing site for a pre-launch Christian prayer app; join the waitlist",
+  "date": "2026-12-06"
+ }
+]

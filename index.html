@@ -4,170 +4,212 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LetGod | Bring Your Emotions to God</title>
-  <meta name="description" content="LetGod is a Christian spiritual companion app that helps you bring what you are feeling to God through emotional check-ins, personalized scripture, prayer journaling, and reflection insights.">
-  <meta name="theme-color" content="#2f6f4f">
+  <meta name="description" content="A daily Christian companion that helps you bring your emotions, prayers and everyday experiences into your relationship with God.">
+  <meta name="theme-color" content="#f8fbf9">
   <link rel="canonical" href="https://letgod.app/">
+  <link rel="icon" type="image/png" href="assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/img/mark-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container nav">
-      <a class="logo" href="./">
-        <span class="logo-mark">L</span>
-        <span>LetGod</span>
-      </a>
-      <nav class="menu" aria-label="Main">
-        <a href="./">Home</a>
-        <a href="features/">Features</a>
-        <a href="faq/">FAQ</a>
-        <a href="privacy/">Privacy</a>
-        <a href="terms/">Terms</a>
-        <a href="account-deletion/">Delete Account</a>
-        <a class="btn btn-primary" href="contact/">Contact</a>
+    <div class="container">
+      <nav class="pill" aria-label="Main">
+        <a class="wordmark" href="./" aria-label="LetGod home">
+          <img src="assets/img/mark-96.png" width="32" height="32" alt="">
+          <span>LetGod</span>
+        </a>
+        <div class="menu">
+          <a href="faq/">FAQ</a>
+          <a href="safety/">Safety</a>
+          <a href="contact/">Contact</a>
+        </div>
+        <a class="btn btn--accent btn--sm" href="https://play.google.com/store/apps/details?id=com.goldbrim.letgodapp">Get it on Android</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
-      <div class="container hero-shell">
-        <div class="reveal">
-          <p class="kicker">Christian spiritual companion</p>
-          <h1>Bring what you are feeling to God, with practical daily support.</h1>
-          <p class="lead">LetGod helps you name hard emotions, pray honestly, and receive spiritually grounded resources matched to your current season. Calm design, clear privacy, and meaningful follow-through.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://forms.gle/33JpCEbniCet5w128">Join the Waitlist</a>
-            <a class="btn btn-ghost" href="contact/">Contact Us</a>
-            <a class="btn btn-ghost" href="privacy/">Read Privacy Policy</a>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Let go, and let God</h1>
+          <p class="lead">A daily Christian companion that helps you bring your emotions, prayers and everyday experiences into your relationship with God.</p>
+          <div class="actions">
+            <a class="btn btn--accent" href="https://play.google.com/store/apps/details?id=com.goldbrim.letgodapp">Get it on Android</a>
           </div>
         </div>
-        <aside class="glass-card app-preview reveal">
-          <div class="preview-head">
-            <strong>What the app does</strong>
-            <span class="pulse" aria-hidden="true"></span>
+        <div class="hero__visual">
+          <figure class="screen screen--hero" data-slot="screen-home" data-kind="product" data-alt="The LetGod Home screen on a phone">
+            <img src="assets/img/screen-home.webp" width="720" height="1469" alt="The LetGod Home screen: “What are you carrying today?” with Anxiety, Weakness, Grief and Something Else over a painted river" fetchpriority="high">
+          </figure>
+          <figure class="screen screen--side" data-slot="screen-garden" data-kind="product" data-alt="The Prayer Garden tab in the app">
+            <img src="assets/img/screen-garden.webp" width="720" height="1465" alt="The Prayer Garden: shared prayers grown as flowers, such as Wisdom for a choice, Comfort in grief and Peace for my family" fetchpriority="high">
+          </figure>
+          <img class="hero__flower hero__flower--left" src="assets/img/flower-lavender.webp" width="329" height="420" alt="">
+          <img class="hero__flower hero__flower--right" src="assets/img/flower-marigold.webp" width="393" height="417" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="checkin" aria-labelledby="checkin-title">
+      <div class="container checkin__head">
+        <h2 id="checkin-title">What are you bringing to God?</h2>
+        <p class="lead">Whether it is worry, exhaustion, doubt, or something else, there’s room for it here.</p>
+      </div>
+      <div class="container checkin__body">
+        <ol class="steps">
+          <li data-reveal style="--i:0">
+            <h3><span class="step__num" aria-hidden="true">1</span>Name what’s on your heart</h3>
+            <p>Choose what you’re feeling or find the words for what you’re carrying.</p>
+          </li>
+          <li data-reveal style="--i:1">
+            <h3><span class="step__num" aria-hidden="true">2</span>Spend a moment with God</h3>
+            <p>Receive relevant Scripture, prayer, songs, hymns and Bible stories.</p>
+          </li>
+          <li data-reveal style="--i:2">
+            <h3><span class="step__num" aria-hidden="true">3</span>Keep what speaks to you</h3>
+            <p>Save meaningful verses, prayers and moments to return to whenever you need them.</p>
+          </li>
+          <li data-reveal style="--i:3">
+            <h3><span class="step__num" aria-hidden="true">4</span>Reflect on your journey</h3>
+            <p>Look back on the seasons you’ve walked through with God.</p>
+          </li>
+        </ol>
+        <figure class="screen screen--journey" data-slot="screen-journey" data-kind="product" data-alt="The Journey tab in the app">
+          <img src="assets/img/screen-journey.webp" width="401" height="835" alt="My Journey: past check-ins along one path, filtered by Anxiety, Uncertainty and Weakness, each with its verse, such as Colossians 3:15 and Psalm 4:8" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="devotions" aria-labelledby="devotions-title">
+      <div class="container">
+        <div class="devotions__body">
+          <div class="devotions__head">
+            <h2 id="devotions-title">Make time for God</h2>
+            <p class="lead">Small, meaningful moments to grow in faith throughout your day.</p>
           </div>
-          <ul class="preview-list">
-            <li>Asks: "What are you bringing to God?"</li>
-            <li>Matches scripture, prayers, hymns, and songs to your emotional state</li>
-            <li>Tracks prayer journeys: answered, ongoing, or changed</li>
-            <li>Offers AI-assisted prayer writing and reflection summaries</li>
+          <ul class="practices">
+            <li data-reveal style="--i:0">
+              <img src="assets/img/devotion-prayer-journal.webp" width="240" height="182" alt="" loading="lazy">
+              <div><h3>Prayer Journal</h3><p>Write your prayers, revisit them and reflect on how they change over time.</p></div>
+            </li>
+            <li data-reveal style="--i:1">
+              <img src="assets/img/devotion-scripture-puzzle.webp" width="240" height="146" alt="" loading="lazy">
+              <div><h3>Complete the Scripture</h3><p>Engage with God’s Word, one verse at a time.</p></div>
+            </li>
+            <li data-reveal style="--i:2">
+              <img src="assets/img/devotion-release-receive.webp" width="217" height="198" alt="" loading="lazy">
+              <div><h3>Release &amp; Receive</h3><p>Surrender what weighs on you and make room for God’s gifts.</p></div>
+            </li>
+            <li data-reveal style="--i:3">
+              <img src="assets/img/devotion-be-still.webp" width="227" height="198" alt="" loading="lazy">
+              <div><h3>Be Still</h3><p>Slow down, breathe and rest in God’s presence.</p></div>
+            </li>
+            <li data-reveal style="--i:4">
+              <img src="assets/img/devotion-colours-of-grace.webp" width="240" height="145" alt="" loading="lazy">
+              <div><h3>Colors of Grace</h3><p>Take a creative moment to slow down and reflect on God’s grace.</p></div>
+            </li>
           </ul>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="garden" aria-labelledby="garden-title">
       <div class="container">
-        <div class="section-title reveal">
-          <p class="kicker">Core Experience</p>
-          <h2>A gentle flow from emotion to prayer to perspective</h2>
-          <p class="lead">LetGod is built for believers who want faithful guidance without noise, pressure, or complicated setup.</p>
+        <div class="split-head">
+          <h2 id="garden-title">You don’t have to pray alone</h2>
+          <p class="lead">Plant a prayer in the Prayer Garden, lift others up in prayer and be part of a community rooted in faith.</p>
         </div>
-        <div class="grid-3">
-          <article class="card reveal">
-            <h3>Emotional check-ins</h3>
-            <p>Start each session by naming what you are carrying, then receive spiritually relevant guidance for that moment.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Personalized spiritual resources</h3>
-            <p>Discover scripture, songs, hymns, Bible stories, and prayers aligned to your current emotional and spiritual state.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Prayer journal</h3>
-            <p>Capture prayers over time and mark follow-ups as answered, ongoing, or changed to see God’s faithfulness clearly.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Reflection insights</h3>
-            <p>Review descriptive summaries that highlight recurring themes, gratitude shifts, and long-term spiritual patterns.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Anonymous prayer garden</h3>
-            <p>Optionally share anonymous prayer requests in a moderated space for encouragement and community intercession.</p>
-          </article>
-          <article class="card reveal">
-            <h3>Premium features</h3>
-            <p>Unlock deeper AI-assisted reflections, richer summaries, advanced habits, and additional personalized prayer tools.</p>
-          </article>
-        </div>
+        <ul class="flowers">
+          <li style="--c:1; --h:18rem"><img src="assets/img/flower-lavender.webp" width="329" height="420" alt="" loading="lazy"><div class="flowers__label"><h3>Lavender</h3><p>Peace &amp; healing</p></div></li>
+          <li style="--c:2; --h:14rem"><img src="assets/img/flower-bluebell.webp" width="330" height="423" alt="" loading="lazy"><div class="flowers__label"><h3>Bluebell</h3><p>Comfort in sorrow</p></div></li>
+          <li style="--c:3; --h:12.5rem"><img src="assets/img/flower-marigold.webp" width="393" height="417" alt="" loading="lazy"><div class="flowers__label"><h3>Marigold</h3><p>Thanks &amp; praise</p></div></li>
+          <li style="--c:4; --h:16rem"><img src="assets/img/flower-daisy.webp" width="401" height="457" alt="" loading="lazy"><div class="flowers__label"><h3>Daisy</h3><p>The people we love</p></div></li>
+          <li style="--c:5; --h:19rem"><img src="assets/img/flower-cosmos.webp" width="348" height="445" alt="" loading="lazy"><div class="flowers__label"><h3>Cosmos</h3><p>Faith &amp; hope</p></div></li>
+          <li style="--c:6; --h:13.5rem"><img src="assets/img/flower-fern.webp" width="392" height="369" alt="" loading="lazy"><div class="flowers__label"><h3>Fern</h3><p>Strength &amp; provision</p></div></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container grid-2">
-        <div class="band reveal">
-          <h3>Privacy-minded by design</h3>
-          <p>Your account controls, data deletion options, and policy links are always accessible. We prioritize clear language and practical user control.</p>
-          <p><a href="account-deletion/">See account and data deletion process</a></p>
+    <section class="plans" aria-labelledby="plans-title">
+      <div class="container grid12">
+        <div class="plans__head">
+          <h2 id="plans-title">Grow in prayer, day by day</h2>
+          <p class="lead">Build meaningful habits of prayer and reflection for free, with more opportunities to personalize your spiritual journey through Personal insights.</p>
         </div>
-        <div class="band reveal">
-          <h3>Faith-centered and accessible</h3>
-          <p>LetGod is unapologetically Christian in foundation, while welcoming anyone seeking a calm space to process emotions and reflect spiritually.</p>
-          <p><a href="features/">Explore product features</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container reveal">
-        <div class="section-title">
-          <p class="kicker">Coming Soon</p>
-          <h2>App Store and Google Play</h2>
-          <p class="lead">Badges will appear here when the app is live. For now, join the waitlist for launch updates.</p>
-        </div>
-        <div class="badge-placeholders grid-2">
-          <div class="card badge-slot">
-            <h3>App Store</h3>
-            <p>iOS launch pending.</p>
+        <div class="insights">
+        <figure class="rhythm">
+          <div class="rhythm__card">
+            <div class="rhythm__head">
+              <p class="rhythm__title" id="rhythm-title">Weekly rhythm</p>
+              <p class="rhythm__peak">Strongest on Sunday</p>
+            </div>
+            <ol class="rhythm__bars" aria-labelledby="rhythm-title">
+              <li style="--v:2"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">2</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">M</span><span class="visually-hidden">Monday, 2 check-ins</span></li>
+              <li style="--v:1"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">1</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">T</span><span class="visually-hidden">Tuesday, 1 check-in</span></li>
+              <li style="--v:3"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">3</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">W</span><span class="visually-hidden">Wednesday, 3 check-ins</span></li>
+              <li style="--v:2"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">2</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">T</span><span class="visually-hidden">Thursday, 2 check-ins</span></li>
+              <li style="--v:3"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">3</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">F</span><span class="visually-hidden">Friday, 3 check-ins</span></li>
+              <li style="--v:1"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">1</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">S</span><span class="visually-hidden">Saturday, 1 check-in</span></li>
+              <li class="is-peak" style="--v:4"><span class="rhythm__track" aria-hidden="true"><span class="rhythm__count">4</span><span class="rhythm__fill"></span></span><span class="rhythm__day" aria-hidden="true">S</span><span class="visually-hidden">Sunday, 4 check-ins</span></li>
+            </ol>
           </div>
-          <div class="card badge-slot">
-            <h3>Google Play</h3>
-            <p>Android launch pending.</p>
+        </figure>
+        <figure class="terms">
+          <div class="terms__card">
+            <div class="rhythm__head">
+              <p class="rhythm__title" id="terms-title">Terms</p>
+              <p class="rhythm__peak">Anxiety most often</p>
+            </div>
+            <ol class="terms__list" aria-labelledby="terms-title">
+              <li class="is-peak" style="--share:0.55"><span class="terms__label">Anxiety</span><span class="terms__value">11 <span class="terms__pct">55%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+              <li style="--share:0.15"><span class="terms__label">Uncertainty</span><span class="terms__value">3 <span class="terms__pct">15%</span></span><span class="terms__track" aria-hidden="true"><span class="terms__fill"></span></span></li>
+            </ol>
           </div>
+        </figure>
         </div>
       </div>
     </section>
 
-    <section class="cta">
-      <div class="container">
-        <div class="cta-panel reveal">
-          <h2>Build a steady prayer life with support that meets you where you are</h2>
-          <p>LetGod supports spiritual reflection and personal growth. It is not a clinical or emergency mental health service.</p>
-          <div class="hero-actions">
-            <a class="btn btn-ghost" href="https://forms.gle/33JpCEbniCet5w128">Join the Waitlist</a>
-            <a class="btn btn-ghost" href="contact/">Contact Us</a>
-            <a class="btn btn-ghost" href="privacy/">Read Privacy Policy</a>
+    <section class="close" aria-labelledby="close-title">
+      <figure class="close__art" data-slot="close-art" data-alt="The dawn valley from the app's daily reminder">
+        <img src="assets/img/dawn.webp" width="1661" height="947" alt="" loading="lazy">
+      </figure>
+      <div class="container close__inner">
+        <div class="close__text">
+          <h2 id="close-title">Whatever today brings, bring it to God.</h2>
+          <p class="lead">Make space for faith, prayer and reflection in your everyday life.</p>
+          <div class="actions">
+            <a class="btn btn--accent" href="https://play.google.com/store/apps/details?id=com.goldbrim.letgodapp">Get it on Android</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-grid">
-      <div>
-        <strong>LetGod</strong>
-        <p>Christian spiritual companion for emotional honesty, prayer, and reflection.</p>
-      </div>
-      <div>
-        <strong>Legal</strong>
-        <p><a href="privacy/">Privacy Policy</a></p>
-        <p><a href="terms/">Terms of Service</a></p>
-        <p><a href="account-deletion/">Account & Data Deletion</a></p>
-      </div>
-      <div>
-        <strong>Support</strong>
-        <p><a href="faq/">FAQ</a></p>
-        <p><a href="safety/">Safety Standards</a></p>
-        <p><a href="contact/">Contact & Compliance</a></p>
-        <small>Copyright <span id="year"></span> LetGod. All rights reserved.</small>
-      </div>
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer__links" aria-label="Footer">
+        <a href="faq/">FAQ</a>
+        <a href="safety/">Safety standards</a>
+        <a href="contact/">Contact</a>
+        <a href="privacy/">Privacy policy</a>
+        <a href="terms/">Terms of service</a>
+        <a href="account-deletion/">Account &amp; data deletion</a>
+      </nav>
+      <p class="footer__note">LetGod is designed for prayer, spiritual reflection and personal growth. It is not a substitute for professional mental health care or emergency support.</p>
+      <p class="footer__legal">Copyright <span id="year">2026</span> LetGod.</p>
     </div>
   </footer>
 
   <script src="assets/app.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>
-

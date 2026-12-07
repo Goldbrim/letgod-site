@@ -25,7 +25,6 @@ Then visit `http://localhost:8080`.
 ## Included Pages
 
 - Home: `index.html`
-- Features: `features/`
 - Privacy Policy: `privacy/`
 - Terms of Service: `terms/`
 - Account & Data Deletion: `account-deletion/`

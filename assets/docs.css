@@ -1,0 +1,12 @@
+/* Hallmark · shape: Long Document (/faq/, /privacy/, /terms/, /safety/, /contact/, /account-deletion/, /404) and an Index of the five tabs (/features/) · genre: editorial · theme: brand · redesign: full · job: try · draw: 2ab49b
+ * paper: oklch(98.6% 0.005 150) · accent: oklch(74.1% 0.131 82) · display: Merriweather · body: Segoe UI, system sans (the app's platform sans) · hero: Banner · nav: floating pill · footer: statement · signature: kept from the home page, the documents carry none
+ * axes: light/roman-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H4 E4 S4 R5 V3 · weakest: P and V, legal documents should read plainly; their wording is untouched and only the type, measure and chrome changed */
+/* Hallmark · waive 78 · Long Document shape on the legal and FAQ pages, h2s are inline document heads at --text-2xl · privacy, terms and the FAQ are read section by section, and 52px heads every few paragraphs would shout over the policy text */
+/* Hallmark · waive 77 · Long Document shape, one 70ch text column per legal page · a policy or FAQ is prose at a reading measure; widening it to ten columns would make the terms harder to read */
+/* Hallmark · waive 79 · Banner posture on the document pages, the safety and 404 heads are one line with a short lead · these pages open straight into their text, and padding the head to fill the fold would push the policy down */
+/* Hallmark · waive 44a · Banner posture on the contact page, its lead sits under a one-line head · the contact channels start right below, so the head stays tight to them */
+/* Hallmark · waive 59 · Long Document shape, each policy title runs straight into its text with a hairline at the seam · a 120px gap between a policy title and its first clause would read as a missing section */
+/* Hallmark · dismissed 42 · the nav is a floating pill, a rounded bar detached from the edge, named in the stamp */
+/* Hallmark · answered F1 · the straight quotes in privacy and terms sit inside legal text, which this redesign leaves exactly as written */
+@import url("./styles.css");
