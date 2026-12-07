@@ -1,5 +1,5 @@
-/* Hallmark · shape: Long Document (/faq/, /privacy/, /terms/, /safety/, /contact/, /account-deletion/, /404) and an Index of the five tabs (/features/) · genre: editorial · theme: brand · redesign: full · job: try · draw: 2ab49b
- * paper: oklch(98.6% 0.005 150) · accent: oklch(74.1% 0.131 82) · display: Merriweather · body: Segoe UI, system sans (the app's platform sans) · hero: Banner · nav: floating pill · footer: statement · signature: kept from the home page, the documents carry none
+/* Hallmark · shape: Long Document (/privacy/, /terms/, /safety/, /contact/, /account-deletion/, /404) and an FAQ index, sticky topics beside questions that open in place (/faq/) · genre: editorial · theme: brand · redesign: full · job: try · draw: 2ab49b
+ * paper: oklch(98.6% 0.005 150) · accent: oklch(74.1% 0.131 82) · display: Merriweather · body: Segoe UI, system sans (the app's platform sans) · hero: Banner · nav: floating pill · footer: links and legal line · signature: kept from the home page, the documents carry none
  * axes: light/roman-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P3 H4 E4 S4 R5 V3 · weakest: P and V, legal documents should read plainly; their wording is untouched and only the type, measure and chrome changed */
 /* Hallmark · waive 78 · Long Document shape on the legal and FAQ pages, h2s are inline document heads at --text-2xl · privacy, terms and the FAQ are read section by section, and 52px heads every few paragraphs would shout over the policy text */

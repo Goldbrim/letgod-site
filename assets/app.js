@@ -47,6 +47,25 @@
     ).observe(bed);
   }
 
+  // FAQ: mark the topic whose questions are in the reading band of the screen.
+  const topicLinks = document.querySelectorAll(".faq__topics a");
+  if (topicLinks.length && "IntersectionObserver" in window) {
+    const linkFor = new Map([...topicLinks].map((a) => [a.getAttribute("href").slice(1), a]));
+    topicLinks[0].setAttribute("aria-current", "true");
+    const topicObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          topicLinks.forEach((a) => a.removeAttribute("aria-current"));
+          const link = linkFor.get(entry.target.id);
+          if (link) link.setAttribute("aria-current", "true");
+        });
+      },
+      { rootMargin: "-25% 0px -65% 0px" }
+    );
+    document.querySelectorAll(".faq__group").forEach((group) => topicObserver.observe(group));
+  }
+
   const yearNode = document.getElementById("year");
   if (yearNode) yearNode.textContent = String(new Date().getFullYear());
 })();
